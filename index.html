@@ -1,40 +1,609 @@
-ARTUR ARRAIS
-NUTRIÇÃO DESCOMPLICADA
-INÍCIO
-REDUÇÃO DE DANOS
-MEDIDAS
-GUIA FODMAPS
-MANUAL DE CHÁS
-ATIVIDADE FÍSICA
-ORGANIZAÇÃO
-SUPLEMENTOS
-INDUSTRIALIZADOS
-FRUTAS
-RECEITAS
-Seja bem-vindo(a)
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Artur Arrais — Nutrição Descomplicada</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--o:#E87722;--od:#C4611A;--b:#B39068;--bc:#E8DCC8;--cr:#FBF6EF;--t:#3A2E24;--ts:#6B5A49;--w:#FFF;--g:#6B8E5A;--r:#B04E3A;--am:#D4A04A;--sh:0 4px 20px rgba(58,46,36,.08)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Montserrat',sans-serif;background:var(--cr);color:var(--t);line-height:1.7;font-weight:300}
+h1,h2,h3,h4{font-family:'Cormorant Garamond',serif;font-weight:600;color:var(--t)}
+header{background:var(--w);padding:1.8rem 1.5rem;text-align:center;border-bottom:3px solid var(--bc)}
+.bn{font-family:'Cormorant Garamond',serif;font-size:2.2rem;color:var(--b);letter-spacing:5px;text-transform:uppercase;font-weight:500;margin-bottom:.2rem}
+.bt{color:var(--o);font-size:.8rem;letter-spacing:4px;text-transform:uppercase;font-weight:500}
+nav.tabs{background:var(--w);border-bottom:1px solid var(--bc);position:sticky;top:0;z-index:100;box-shadow:var(--sh)}
+.tw{max-width:1300px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:.15rem}
+.tb{background:none;border:none;padding:.9rem .8rem;font-family:'Montserrat',sans-serif;font-size:.7rem;letter-spacing:1.2px;text-transform:uppercase;color:var(--ts);cursor:pointer;font-weight:500;border-bottom:3px solid transparent;transition:all .3s}
+.tb:hover{color:var(--o)}.tb.a{color:var(--o);border-bottom-color:var(--o)}
+main{max-width:1100px;margin:0 auto;padding:2.5rem 1.5rem 4rem}
+.P{display:none;animation:fi .5s ease}.P.a{display:block}
+@keyframes fi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.P h2{font-size:2.2rem;color:var(--o);margin-bottom:.3rem;text-align:center}
+.P h3.sub{font-size:1.5rem;color:var(--b);text-align:center;margin:2.5rem 0 .5rem;font-weight:500}
+.P .intro{text-align:center;color:var(--ts);max-width:720px;margin:0 auto 2rem;font-style:italic}
+.dv{width:60px;height:2px;background:var(--b);margin:1rem auto 2rem}
+.dk{background:linear-gradient(135deg,var(--bc) 0%,var(--cr) 100%);border-left:4px solid var(--o);padding:1rem 1.3rem;border-radius:6px;margin:1.2rem 0;font-style:italic;font-size:.92rem}
+.dk strong{font-style:normal;color:var(--od)}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;margin-top:1.5rem}
+.cd{background:var(--w);padding:1.5rem;border-radius:8px;box-shadow:var(--sh);border-top:3px solid var(--o);transition:transform .3s,box-shadow .3s}
+.cd:hover{transform:translateY(-3px);box-shadow:0 8px 28px rgba(58,46,36,.12)}
+.cd h3{color:var(--o);font-size:1.4rem;margin-bottom:.6rem}
+.cd ul{list-style:none;padding:0}.cd ul li{padding:.35rem 0 .35rem 1.2rem;position:relative;font-size:.9rem}
+.cd ul li::before{content:"✓";position:absolute;left:0;color:var(--o);font-weight:700}
+.ac{margin-top:1.2rem}
+.ai{background:var(--w);margin-bottom:.6rem;border-radius:8px;overflow:hidden;box-shadow:var(--sh);border-left:4px solid var(--bc);transition:border-color .3s}
+.ai.op{border-left-color:var(--o)}
+.ah{padding:1rem 1.3rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:600;color:var(--t);user-select:none}
+.ah .ic{color:var(--o);font-size:1.2rem;transition:transform .3s}.ai.op .ah .ic{transform:rotate(45deg)}
+.ab{max-height:0;overflow:hidden;transition:max-height .5s ease,padding .4s;padding:0 1.3rem}
+.ai.op .ab{max-height:12000px;padding:0 1.3rem 1.3rem}
+.ab p{margin-bottom:.7rem;font-size:.92rem}.ab ul{padding-left:1.2rem;margin-bottom:.7rem;font-size:.92rem}.ab ul li{margin-bottom:.35rem}
+.ab strong{color:var(--od)}
+/* medidas */
+.mi{background:var(--w);padding:1.3rem;margin-bottom:.8rem;border-radius:8px;box-shadow:var(--sh);display:flex;gap:1rem;align-items:flex-start}
+.mn{background:var(--o);color:#fff;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:700;flex-shrink:0}
+.mi h4{color:var(--o);font-size:1.2rem;margin-bottom:.3rem}
+/* FODMAP */
+.fs{width:100%;max-width:400px;padding:.8rem 1.1rem;border:2px solid var(--bc);border-radius:30px;font-family:inherit;font-size:.95rem;outline:none;background:var(--w);color:var(--t)}.fs:focus{border-color:var(--o)}
+.fc{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:center;margin:1rem 0}
+.fb{padding:.5rem .9rem;border:2px solid var(--bc);background:var(--w);color:var(--ts);border-radius:30px;cursor:pointer;font-family:inherit;font-size:.72rem;letter-spacing:1px;text-transform:uppercase;font-weight:500;transition:all .2s}
+.fb:hover{border-color:var(--o)}.fb.a{background:var(--o);color:#fff;border-color:var(--o)}
+.fg{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.6rem;margin-top:.8rem}
+.fi{background:var(--w);padding:.8rem 1rem;border-radius:8px;box-shadow:var(--sh);border-left:4px solid var(--bc);display:flex;justify-content:space-between;align-items:center;gap:.4rem}
+.fi.baixo{border-left-color:var(--g)}.fi.moderado{border-left-color:var(--am)}.fi.alto{border-left-color:var(--r)}
+.fn{font-weight:500;font-size:.88rem}.ft{font-size:.65rem;padding:.15rem .5rem;border-radius:20px;text-transform:uppercase;letter-spacing:.8px;font-weight:600;color:#fff}
+.ft.baixo{background:var(--g)}.ft.moderado{background:var(--am)}.ft.alto{background:var(--r)}
+.fcat{font-size:.68rem;color:var(--ts);font-style:italic;margin-top:.15rem}
+.fem{font-size:1.1rem;margin-right:.3rem}
+.fl{display:flex;flex-wrap:wrap;gap:1.2rem;justify-content:center;margin:.8rem 0 1.5rem;font-size:.85rem}
+.fli{display:flex;align-items:center;gap:.4rem}.fld{width:13px;height:13px;border-radius:50%}
+/* Chá */
+.chg{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.8rem;margin-top:1rem}
+.chc{background:var(--w);padding:1rem 1.2rem;border-radius:8px;box-shadow:var(--sh);border-top:3px solid var(--bc)}
+.chc h4{font-size:1.2rem;color:var(--o);margin-bottom:.3rem}
+.chm{display:inline-block;background:var(--bc);color:var(--t);padding:.15rem .6rem;border-radius:20px;font-size:.68rem;text-transform:uppercase;letter-spacing:1px;font-weight:600;margin-bottom:.4rem}
+.chc p{font-size:.85rem;color:var(--ts)}
+/* Receitas */
+.rsn{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem;margin:1rem 0 1.5rem}
+.rsn button{padding:.6rem 1.1rem;border:2px solid var(--bc);background:var(--w);color:var(--ts);border-radius:30px;cursor:pointer;font-family:inherit;font-size:.75rem;letter-spacing:1.2px;text-transform:uppercase;font-weight:500;transition:all .2s}
+.rsn button:hover{border-color:var(--o)}.rsn button.a{background:var(--o);color:#fff;border-color:var(--o)}
+.rg{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem}
+.rc{background:var(--w);border-radius:8px;box-shadow:var(--sh);border-top:3px solid var(--o);overflow:hidden;cursor:pointer;transition:transform .3s,box-shadow .3s}
+.rc:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(58,46,36,.12)}
+.rch{padding:1rem 1.2rem .5rem;display:flex;justify-content:space-between;align-items:flex-start}
+.rch h4{font-size:1.15rem;color:var(--o);margin-bottom:.2rem}.rch .ra{color:var(--o);transition:transform .3s}.rc.op .rch .ra{transform:rotate(180deg)}
+.rtg{font-size:.65rem;color:var(--ts);text-transform:uppercase;letter-spacing:1.2px}
+.rb{display:none;padding:0 1.2rem 1.2rem;border-top:1px solid var(--bc);margin-top:.5rem}
+.rc.op .rb{display:block;padding-top:.8rem}
+.rb h5{font-size:.78rem;text-transform:uppercase;letter-spacing:1.2px;color:var(--o);margin:.6rem 0 .3rem;font-family:'Montserrat',sans-serif;font-weight:600}
+.rb ul{padding-left:1.1rem;font-size:.85rem;margin-bottom:.2rem}.rb p{font-size:.85rem;line-height:1.6}
+/* Frutas */
+.frug{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:.8rem;margin-top:1.5rem}
+.fruc{background:var(--w);padding:1rem;border-radius:8px;box-shadow:var(--sh);text-align:center;border-top:3px solid var(--o);transition:transform .3s}
+.fruc:hover{transform:translateY(-2px)}
+.fruc .emoji{font-size:2.2rem;display:block;margin-bottom:.3rem}
+.fruc h4{font-size:1rem;color:var(--o);margin-bottom:.2rem}
+.fruc p{font-size:.82rem;color:var(--ts)}
+.frus{width:100%;max-width:350px;padding:.7rem 1rem;border:2px solid var(--bc);border-radius:30px;font-family:inherit;font-size:.9rem;outline:none;background:var(--w);color:var(--t);margin:0 auto;display:block}.frus:focus{border-color:var(--o)}
+/* Brands */
+.bg{display:flex;flex-wrap:wrap;gap:.6rem;margin:.8rem 0}
+.bc{background:var(--bc);padding:.5rem 1rem;border-radius:30px;font-size:.78rem;font-weight:600;color:var(--t);letter-spacing:.5px}
+/* Quick links */
+.ql{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1rem;margin-top:2rem}
+.qli{background:var(--w);padding:1.2rem;border-radius:8px;text-align:center;cursor:pointer;box-shadow:var(--sh);border:2px solid transparent;transition:all .3s}
+.qli:hover{border-color:var(--o);transform:translateY(-2px)}
+.qli h4{color:var(--o);font-size:1.05rem}.qli p{font-size:.78rem;color:var(--ts);margin-top:.2rem}
+.em{text-align:center;color:var(--ts);font-style:italic;padding:1.5rem;grid-column:1/-1}
+footer{background:var(--t);color:var(--bc);padding:2rem 1.5rem;text-align:center;font-size:.85rem}
+footer .fn{font-family:'Cormorant Garamond',serif;color:var(--o);font-size:1.4rem;letter-spacing:2px;margin-bottom:.4rem}
+@media(max-width:600px){.tb{padding:.7rem .5rem;font-size:.62rem}.bn{font-size:1.6rem}
+.fg,.frug{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}}
+</style>
+</head>
+<body>
+<header><h1 class="bn">Artur Arrais</h1><p class="bt">Nutrição Descomplicada</p></header>
+<nav class="tabs"><div class="tw">
+<button class="tb a" data-t="home">Início</button>
+<button class="tb" data-t="rd">Redução de Danos</button>
+<button class="tb" data-t="med">Medidas</button>
+<button class="tb" data-t="fod">Guia FODMAPs</button>
+<button class="tb" data-t="cha">Manual de Chás</button>
+<button class="tb" data-t="atv">Atividade Física</button>
+<button class="tb" data-t="org">Organização</button>
+<button class="tb" data-t="sup">Suplementos</button>
+<button class="tb" data-t="ind">Industrializados</button>
+<button class="tb" data-t="fru">Frutas</button>
+<button class="tb" data-t="rec">Receitas</button>
+</div></nav>
+<main>
 
-Este é um espaço criado para meus pacientes. Aqui você encontra orientações práticas, estratégias para momentos especiais e guias para te acompanhar na sua jornada de saúde.
-Nutrição de verdade é aquela que cabe na sua rotina.
-Redução de Danos
-Pizza, sushi, viagens
-Medidas
-Tirar em casa
-Guia FODMAPs
-Alimentos e busca
-Manual de Chás
-Calmantes, digestão
-Atividade Física
-Pré-treino e provas
-Organização
-Planejamento alimentar
-Suplementos
-Guia definitivo
-Industrializados
-Como escolher melhor
-Frutas
-Lista de substituição
-Receitas
-Doces, salgadas, low FODMAP
-Artur Arrais
-Nutrição Descomplicada
-© 2026 — Conteúdo informativo, não substitui a consulta individualizada.
+<!-- HOME -->
+<section class="P a" id="home">
+<div style="text-align:center;padding:2rem 0">
+<h2>Seja bem-vindo(a)</h2><div class="dv"></div>
+<p style="max-width:720px;margin:1rem auto;color:var(--ts);font-size:1.05rem">Este é um espaço criado para meus pacientes. Aqui você encontra orientações práticas, estratégias para momentos especiais e guias para te acompanhar na sua jornada de saúde.</p>
+<p><strong style="color:var(--o)">Nutrição de verdade é aquela que cabe na sua rotina.</strong></p>
+</div>
+<div class="ql">
+<div class="qli" onclick="go('rd')"><h4>Redução de Danos</h4><p>Pizza, sushi, viagens</p></div>
+<div class="qli" onclick="go('med')"><h4>Medidas</h4><p>Tirar em casa</p></div>
+<div class="qli" onclick="go('fod')"><h4>Guia FODMAPs</h4><p>Alimentos e busca</p></div>
+<div class="qli" onclick="go('cha')"><h4>Manual de Chás</h4><p>Calmantes, digestão</p></div>
+<div class="qli" onclick="go('atv')"><h4>Atividade Física</h4><p>Pré-treino e provas</p></div>
+<div class="qli" onclick="go('org')"><h4>Organização</h4><p>Planejamento alimentar</p></div>
+<div class="qli" onclick="go('sup')"><h4>Suplementos</h4><p>Guia definitivo</p></div>
+<div class="qli" onclick="go('ind')"><h4>Industrializados</h4><p>Como escolher melhor</p></div>
+<div class="qli" onclick="go('fru')"><h4>Frutas</h4><p>Lista de substituição</p></div>
+<div class="qli" onclick="go('rec')"><h4>Receitas</h4><p>Doces, salgadas, low FODMAP</p></div>
+</div>
+</section>
+
+<!-- REDUÇÃO DE DANOS -->
+<section class="P" id="rd">
+<h2>Redução de Danos</h2><div class="dv"></div>
+<p class="intro">Comer fora e viajar faz parte da vida. Estratégias inteligentes para aproveitar sem prejudicar seus resultados.</p>
+<h3 class="sub">Refeições Livres</h3>
+<div class="dk"><strong>Ponto principal:</strong> No dia que for fazer uma refeição diferente, <strong>não pule as refeições anteriores</strong>. Apenas troque o jantar (ou a refeição escolhida) pela que vai fazer diferente.</div>
+<div class="dk"><strong>Sem compensação:</strong> Não há necessidade de compensar as calorias do dia anterior. Não deixe de se alimentar normalmente no dia seguinte — não precisa passar o dia na academia nem fazer jejum. Apenas volte para a rotina.</div>
+<div class="ac">
+<div class="ai"><div class="ah"><span>🍕 Dia de Pizza</span><span class="ic">+</span></div><div class="ab"><ul>
+<li><strong>Antes:</strong> refeições proteicas no dia (ovos, frango, peixe). Não chegue com fome extrema.</li>
+<li><strong>Prefira:</strong> massa fina e recheios proteicos (frango, atum, carne seca).</li>
+<li><strong>Quantidade:</strong> 3-4 fatias (mulheres), 4-5 (homens). Coma devagar.</li>
+<li><strong>Bebida:</strong> água com gás, chá gelado sem açúcar ou refri zero.</li>
+<li><strong>Evite:</strong> sobremesa logo após. Se quiser doce, aguarde 1-2 horas.</li>
+</ul></div></div>
+<div class="ai"><div class="ah"><span>🍔 Dia de Hambúrguer</span><span class="ic">+</span></div><div class="ab"><ul>
+<li><strong>Prefira:</strong> artesanal a fast-food ultraprocessado.</li>
+<li><strong>Escolha um:</strong> burger caprichado OU acompanhamento pesado — não ambos.</li>
+<li><strong>Molhos:</strong> peça à parte. Prefira <strong>ketchup</strong> e evite maionese. Barbecue e cheddar agregam bastante caloria.</li>
+<li><strong>Combo:</strong> burger + salada ou porção pequena de batata. Sem refrigerante adoçado.</li>
+</ul></div></div>
+<div class="ai"><div class="ah"><span>🍣 Dia de Sushi</span><span class="ic">+</span></div><div class="ab"><ul>
+<li><strong>Prefira:</strong> peças com <strong>carboidrato junto</strong> (niguiris, joe, uramakis simples).</li>
+<li><strong>Evite só sashimis:</strong> têm mais gordura e não trazem equilíbrio completo.</li>
+<li><strong>Evite rodízio e frituras:</strong> rodízios levam ao exagero, frituras somam muita gordura.</li>
+<li><strong>Cuidado com:</strong> cream cheese, maionese e molhos doces. Shoyu light com moderação.</li>
+</ul></div></div>
+<div class="ai"><div class="ah"><span>🍨 Dia de Açaí</span><span class="ic">+</span></div><div class="ab"><ul>
+<li><strong>Base:</strong> sem xarope de guaraná. Puro ou batido com banana.</li>
+<li><strong>Tamanho:</strong> 200-300ml. Potes grandes passam de 800 kcal.</li>
+<li><strong>Quando:</strong> <strong>pré ou pós-treino</strong>, ou para <strong>substituir uma refeição</strong>.</li>
+<li><strong>Sempre inclua frutas</strong> (banana, morango). Complemento bom: granola sem açúcar.</li>
+<li>Pode incluir <strong>pequena quantidade</strong> de leite condensado ou doce de leite se gostar muito.</li>
+<li><strong>Evite:</strong> coco, pasta de amendoim, Nutella, paçoca, M&M, granola adoçada.</li>
+</ul></div></div>
+<div class="ai"><div class="ah"><span>🥩 Dia de Churrasco</span><span class="ic">+</span></div><div class="ab"><ul>
+<li><strong>Antes:</strong> mantenha as refeições normais. Não vá em jejum.</li>
+<li><strong>Carnes magras:</strong> picanha sem gordura, fraldinha, maminha, alcatra, filé, frango, coração.</li>
+<li><strong>Acompanhamentos:</strong> <strong>saladas e vinagrete</strong>. Arroz ou farofa — escolha um.</li>
+<li><strong>Pão de alho, maionese e queijos pesados:</strong> são calóricos e costumam passar despercebidos na quantidade.</li>
+<li><strong>Mastigue bem:</strong> desacelere — a saciedade demora a chegar.</li>
+</ul></div></div>
+<div class="ai"><div class="ah"><span>🍺 Consumo de Álcool</span><span class="ic">+</span></div><div class="ab">
+<p>O álcool é calórico (7 kcal/g), prejudica hipertrofia, recuperação, sono e queima de gordura.</p>
+<ul>
+<li><strong>Destilados:</strong> gin com tônica zero, vodka com soda/limão, whisky com gelo.</li>
+<li><strong>Cerveja:</strong> pilsens comuns/lights. 1 long neck ≈ 140 kcal; uma IPA pode ter 250-300.</li>
+<li><strong>Vinho:</strong> tinto seco ou branco seco.</li>
+<li><strong>Evite:</strong> caipirinha com açúcar, drinks cremosos, energético + destilado.</li>
+<li><strong>Hidratação:</strong> 1 bebida = 1 copo de água. Coma antes e durante.</li>
+<li><strong>Dia seguinte:</strong> sono, hidratação e refeições normais. Nada de jejum.</li>
+</ul></div></div>
+</div>
+<h3 class="sub">Viagens</h3>
+<div class="ac">
+<div class="ai"><div class="ah"><span>✈️ Viagens de Férias</span><span class="ic">+</span></div><div class="ab">
+<p>O objetivo é <strong>manter</strong>, não emagrecer.</p>
+<ul>
+<li><strong>Regra 80/20:</strong> 80% equilíbrio; 20% aproveite.</li>
+<li><strong>Café da manhã:</strong> proteínas (ovos, queijos, iogurte, frutas).</li>
+<li><strong>1 refeição livre por dia, não 3.</strong></li>
+<li><strong>Priorize frutas:</strong> in natura ou em suco natural.</li>
+<li><strong>Hidratação:</strong> garrafa sempre junto. Álcool desidrata — intercale com água.</li>
+<li><strong>Movimento:</strong> caminhe, escadas, explore a pé.</li>
+<li><strong>Lanches de bolso:</strong> castanhas, barrinhas proteicas, frutas.</li>
+</ul></div></div>
+<div class="ai"><div class="ah"><span>💼 Viagens a Trabalho</span><span class="ic">+</span></div><div class="ab"><ul>
+<li><strong>Hotel:</strong> frigobar. Compre iogurte, frutas, água e castanhas no mercado.</li>
+<li><strong>Aeroporto:</strong> leve lanche de casa.</li>
+<li><strong>Jantares:</strong> prato equilibrado, não negligencie o carboidrato. Cuidado com pratos pesados e com muito molho. Modere no álcool.</li>
+<li><strong>Café de hotel:</strong> ovos, frios magros, queijos, frutas, iogurte natural.</li>
+<li><strong>Sono:</strong> priorize — afeta fome, compulsão e rendimento.</li>
+</ul></div></div>
+<div class="ai"><div class="ah"><span>🧳 Kit Viagem</span><span class="ic">+</span></div><div class="ab"><ul>
+<li>Garrafa de água reutilizável</li><li>Castanhas porcionadas (20-30g)</li>
+<li>Barrinhas proteicas (mín. 10g proteína, máx. 8g açúcar)</li>
+<li>Whey em sachês</li><li>Chá (camomila/hortelã)</li>
+<li>Probiótico — especialmente se costuma ter alterações intestinais em viagens</li>
+</ul></div></div>
+</div>
+</section>
+
+<!-- MEDIDAS -->
+<section class="P" id="med">
+<h2>Como Tirar Suas Medidas</h2><div class="dv"></div>
+<p class="intro">Consistência é mais importante que precisão absoluta.</p>
+<div class="dk"><strong>Regras:</strong> manhã, jejum, roupa íntima/treino, fita flexível paralela ao chão, lado direito, mesmo horário.</div>
+<div class="mi"><div class="mn">1</div><div><h4>Braço</h4><p>Braço relaxado. Ponto médio entre ombro e cotovelo.</p></div></div>
+<div class="mi"><div class="mn">2</div><div><h4>Peitoral / Tórax</h4><p>Fita por baixo das axilas, linha dos mamilos (H) ou acima do busto (M).</p></div></div>
+<div class="mi"><div class="mn">3</div><div><h4>Cintura</h4><p>Ponto mais estreito, ~2 dedos acima do umbigo. Barriga relaxada.</p></div></div>
+<div class="mi"><div class="mn">4</div><div><h4>Abdômen</h4><p>Linha do umbigo. Respiração normal.</p></div></div>
+<div class="mi"><div class="mn">5</div><div><h4>Quadril</h4><p>Pés juntos. Parte mais larga do quadril/glúteo.</p></div></div>
+<div class="mi"><div class="mn">6</div><div><h4>Coxa</h4><p>Peso distribuído. Parte mais volumosa, abaixo da prega glútea.</p></div></div>
+<div class="mi"><div class="mn">7</div><div><h4>Panturrilha</h4><p>Perna relaxada. Parte mais volumosa.</p></div></div>
+<div class="dk"><strong>Dica:</strong> tire fotos de frente, lado e costas nas mesmas condições.</div>
+</section>
+
+<!-- FODMAP -->
+<section class="P" id="fod">
+<h2>Guia FODMAPs</h2><div class="dv"></div>
+<p class="intro">Carboidratos fermentáveis que podem causar desconforto. Use busca e filtros abaixo.</p>
+<div class="fc"><input type="text" class="fs" id="fSrc" placeholder="🔍 Buscar alimento..."></div>
+<div class="fc" id="fBtns">
+<button class="fb a" data-f="all">Todos</button><button class="fb" data-f="baixo">Baixo</button><button class="fb" data-f="moderado">Moderado</button><button class="fb" data-f="alto">Alto</button>
+<button class="fb" data-f="frutas">Frutas</button><button class="fb" data-f="vegetais">Vegetais</button><button class="fb" data-f="proteinas">Proteínas</button><button class="fb" data-f="graos">Grãos</button><button class="fb" data-f="laticinios">Laticínios</button><button class="fb" data-f="oleaginosas">Oleag.</button><button class="fb" data-f="outros">Outros</button>
+</div>
+<div class="fl"><div class="fli"><span class="fld" style="background:var(--g)"></span> Baixo</div><div class="fli"><span class="fld" style="background:var(--am)"></span> Moderado</div><div class="fli"><span class="fld" style="background:var(--r)"></span> Alto</div></div>
+<div class="fg" id="fG"></div>
+<div class="dk" style="margin-top:2rem"><strong>Atenção:</strong> o protocolo FODMAP tem 3 fases (restrição, reintrodução, personalização). Não é para seguir indefinidamente.</div>
+</section>
+
+<!-- CHÁS -->
+<section class="P" id="cha">
+<h2>Manual de Chás</h2><div class="dv"></div>
+<p class="intro">Chás são validados mas não fazem milagres. Atenção às doses. Seus hábitos sempre falam mais alto.</p>
+<div class="ac">
+<div class="ai"><div class="ah"><span>📖 Por que usar chá?</span><span class="ic">+</span></div><div class="ab">
+<p>Recomendados para: sintomas leves de ansiedade/insônia, má digestão e retenção de líquido.</p>
+<p><strong>Erva natural vs. saquinho:</strong> saquinhos podem ser usados, mas ervas naturais trazem maior benefício.</p>
+</div></div>
+<div class="ai"><div class="ah"><span>🫖 Modo de preparo</span><span class="ic">+</span></div><div class="ab">
+<p><strong>Decocção:</strong> ervas em água fria → fogo médio → ferver 10-20 min → tampar 15 min → coar.</p>
+<p><strong>Infusão:</strong> ferver água → desligar fogo → adicionar ervas → tampar 10 min → coar.</p>
+<p><strong>Maceração:</strong> ervas em água fria por 10-24 horas → coar.</p>
+</div></div>
+<div class="ai"><div class="ah"><span>😌 Chás Calmantes</span><span class="ic">+</span></div><div class="ab">
+<p>Para sono e ansiedade/estresse leves.</p>
+<div class="chg">
+<div class="chc"><div class="chm">Infusão</div><h4>🌼 Camomila</h4><p>Calmante clássico, auxilia no sono.</p></div>
+<div class="chc"><div class="chm">Infusão</div><h4>🌿 Erva-cidreira</h4><p>Relaxante e digestivo.</p></div>
+<div class="chc"><div class="chm">Infusão</div><h4>🍃 Passiflora</h4><p>Folhas de maracujá — ansiolítico natural.</p></div>
+<div class="chc"><div class="chm">Infusão</div><h4>🌱 Melissa</h4><p>Semelhante à erva-cidreira.</p></div>
+<div class="chc"><div class="chm">Maceração</div><h4>🍊 Laranja-amarga</h4><p>Para ansiedade e insônia.</p></div>
+<div class="chc"><div class="chm">Decocção</div><h4>🌳 Mulungu</h4><p>Sedativo natural.</p></div>
+</div></div></div>
+<div class="ai"><div class="ah"><span>💧 Chás para Retenção</span><span class="ic">+</span></div><div class="ab">
+<div class="chg">
+<div class="chc"><div class="chm">Infusão</div><h4>🌾 Cavalinha</h4><p>Diurético natural.</p></div>
+<div class="chc"><div class="chm">Infusão</div><h4>🍃 Chapéu-de-couro</h4><p>Eliminação de líquidos.</p></div>
+<div class="chc"><div class="chm">Infusão</div><h4>🌺 Hibisco</h4><p>Diurético e antioxidante.</p></div>
+</div>
+<div class="dk"><strong>Lembre:</strong> água, sono e atividade física sempre falam mais alto que o chá.</div>
+</div></div>
+<div class="ai"><div class="ah"><span>🌿 Chás para Digestão</span><span class="ic">+</span></div><div class="ab">
+<div class="chg">
+<div class="chc"><div class="chm">Infusão</div><h4>Carqueja</h4><p>Amargo, auxilia fígado.</p></div>
+<div class="chc"><div class="chm">Infusão</div><h4>Jurubeba</h4><p>Digestivo.</p></div>
+<div class="chc"><div class="chm">Infusão</div><h4>Espinheira-santa</h4><p>Gastrite e má digestão.</p></div>
+<div class="chc"><div class="chm">Infusão</div><h4>Alcachofra</h4><p>Digestão de gorduras.</p></div>
+<div class="chc"><div class="chm">Infusão</div><h4>Boldo-do-chile</h4><p>Digestivo clássico.</p></div>
+<div class="chc"><div class="chm">Decocção</div><h4>Gengibre</h4><p>Anti-inflamatório, náuseas.</p></div>
+<div class="chc"><div class="chm">Decocção</div><h4>Cúrcuma</h4><p>Anti-inflamatório.</p></div>
+</div></div></div>
+</div>
+</section>
+
+<!-- ATIVIDADE FÍSICA -->
+<section class="P" id="atv">
+<h2>Atividade Física</h2><div class="dv"></div>
+<p class="intro">A nutrição sustenta seus treinos. Entenda como organizar refeições para energia e performance.</p>
+<h3 class="sub">A importância do carboidrato</h3>
+<div class="dk">O <strong>carboidrato é o principal combustível</strong> para quem treina. Armazenado como <strong>glicogênio</strong> nos músculos, leva de <strong>3 a 6 horas</strong> para ser formado. Cortar carbo costuma ter o efeito contrário: perde-se força, rendimento e massa muscular.</div>
+<h3 class="sub">Pré-treino</h3>
+<p style="text-align:center;max-width:720px;margin:0 auto 1.2rem;color:var(--ts);font-size:.92rem">Pré-treino é <strong>tudo aquilo que você come antes de treinar</strong>. A energia vem do <strong>glicogênio muscular</strong>, que leva 3-6h para se formar.</p>
+<div class="ac">
+<div class="ai"><div class="ah"><span>⏱️ 30 min antes</span><span class="ic">+</span></div><div class="ab"><p>Leve, rápida digestão, carboidrato de fácil absorção.</p><ul>
+<li>🍌 1 banana + 1 col. mel</li><li>🍞 1 fatia pão branco com geleia</li><li>🍊 1 copo suco natural</li><li>⚡ 1 gel de carboidrato</li><li>🥤 1 scoop whey + 1 banana</li><li>🌴 2 tâmaras + água</li>
+</ul></div></div>
+<div class="ai"><div class="ah"><span>⏱️ 60 min antes</span><span class="ic">+</span></div><div class="ab"><p>Mais volume, carboidrato + proteína leve.</p><ul>
+<li>🫓 Tapioca com queijo ou frango</li><li>🥖 Pão francês + peito de peru + fruta</li><li>🥣 Iogurte + granola + fruta</li><li>🧇 2 crepiocas com queijo</li><li>🌯 Wrap com frango e salada</li><li>🥣 Mingau de aveia com banana</li>
+</ul></div></div>
+<div class="ai"><div class="ah"><span>⏱️ 90 min+ antes</span><span class="ic">+</span></div><div class="ab"><p>Refeição completa: carboidrato + proteína + gordura.</p><ul>
+<li>🍚 Arroz + frango/carne/peixe + legumes</li><li>🍠 Batata-doce + ovos mexidos + salada</li><li>🍝 Macarrão ao sugo com frango</li><li>🥞 Panqueca de aveia + frutas + pasta de amendoim</li><li>🥪 Sanduíche integral com frango + fruta</li>
+</ul></div></div>
+</div>
+<h3 class="sub">Durante provas e competições</h3>
+<div class="dk">A partir dos <strong>60 minutos</strong> de prova, suplemente <strong>15-20g de carboidrato a cada 30 minutos</strong>. Teste nos treinos antes — nunca experimente algo novo no dia da prova.</div>
+<div class="cg">
+<div class="cd"><h3>Opções práticas</h3><ul>
+<li>⚡ Gel de carboidrato (20-25g/sachê)</li><li>🍬 Jujubas esportivas</li><li>🍌 Banana, tâmara</li><li>🥤 Isotônicos</li><li>🍯 Mel em sachê</li>
+</ul></div></div>
+</section>
+
+<!-- ORGANIZAÇÃO -->
+<section class="P" id="org">
+<h2>Guia de Organização</h2><div class="dv"></div>
+<p class="intro">Ter um planejamento viável para sua rotina, gosto e necessidades é o que sustenta resultados.</p>
+<div class="ac">
+<div class="ai"><div class="ah"><span>📋 Importância do planejamento</span><span class="ic">+</span></div><div class="ab">
+<p>O ambiente determina se o processo será fácil ou difícil. Planejar a alimentação é <strong>tomar controle do ambiente</strong> para que trabalhe a favor dos seus objetivos.</p>
+</div></div>
+<div class="ai"><div class="ah"><span>🗓️ Como se organizar?</span><span class="ic">+</span></div><div class="ab">
+<p>Antes de planejar, responda:</p><ul>
+<li>Quais refeições vou planejar?</li><li>Vou levar algo para o trabalho?</li><li>Para quantos dias?</li><li>Para mais alguém ou só eu?</li><li>Tenho tempo na semana ou só no fim de semana?</li>
+</ul>
+<div class="dk"><strong>Exemplo:</strong> trabalho 08h-17h. Levo almoço e lanche. No domingo, 2h para preparar tudo.</div>
+</div></div>
+<div class="ai"><div class="ah"><span>🍱 Montagem</span><span class="ic">+</span></div><div class="ab">
+<p>Estrutura básica: <strong>Carboidrato</strong> (arroz, macarrão, batata) + <strong>Proteína</strong> (frango, carne, peixe) + <strong>Salada</strong> + <strong>Leguminosas</strong> (feijão, grão-de-bico).</p>
+<p><strong>Recipientes:</strong> vidro ou plástico BPA free. Divisórias ajudam.</p>
+</div></div>
+<div class="ai"><div class="ah"><span>❄️ Armazenamento</span><span class="ic">+</span></div><div class="ab"><ul>
+<li>Refrigeração: <strong>até 3 dias</strong></li><li><strong>Congelar o restante</strong>. Descongele na geladeira.</li><li>Congele na porção exata — só reaquecer.</li><li><strong>Etiquete</strong> com data e conteúdo.</li>
+</ul></div></div>
+<div class="ai"><div class="ah"><span>🛒 Alimentos-chave</span><span class="ic">+</span></div><div class="ab"><ul>
+<li>🍗 Frango desfiado</li><li>🥩 Carne moída</li><li>🍫 Barrinha proteica</li><li>🥤 Whey protein</li><li>🍎 Frutas</li><li>🌾 Aveia</li><li>🥜 Castanhas</li>
+</ul></div></div>
+</div>
+</section>
+
+<!-- SUPLEMENTOS -->
+<section class="P" id="sup">
+<h2>Guia de Suplementos</h2><div class="dv"></div>
+<p class="intro">Suplementos não são obrigatórios. São a cereja do bolo — primeiro você precisa de uma base alimentar + treino bem estabelecidos.</p>
+<div class="ac">
+<div class="ai"><div class="ah"><span>💪 Whey Protein</span><span class="ic">+</span></div><div class="ab">
+<p>Whey é basicamente <strong>proteína</strong> — o equivalente a comer frango, carne ou ovos, mas em menor volume.</p>
+<p><strong>Para que serve:</strong> completar proteína diária, praticidade, saciedade, elevar qualidade de receitas.</p>
+<p><strong>Marcas sugeridas:</strong></p>
+<div class="bg"><span class="bc">Dux</span><span class="bc">Max Titanium</span><span class="bc">Integral Médica</span><span class="bc">Atlhetica</span><span class="bc">Growth</span><span class="bc">Probiotica</span></div>
+<div class="dk"><strong>Atenção:</strong> nas marcas Integral Médica e Max Titanium, verifique se é o <strong>100% Whey</strong>. Existe outro produto com nome "whey" que tem mais carboidrato.</div>
+</div></div>
+<div class="ai"><div class="ah"><span>🐟 Ômega 3</span><span class="ic">+</span></div><div class="ab">
+<p>Óleo encontrado em peixes (salmão, sardinha, atum), sementes (chia, linhaça) e abacate. Função <strong>anti-inflamatória</strong>.</p>
+<p><strong>Dose:</strong> 1g/dia (1000mg de EPA + DHA). Todos os dias.</p>
+<p><strong>Dica:</strong> consumir após uma das refeições principais para evitar retrogosto.</p>
+</div></div>
+<div class="ai"><div class="ah"><span>⚡ Creatina</span><span class="ic">+</span></div><div class="ab">
+<p>Aminoácido produzido pelo organismo. Melhora performance, ganho de massa e função cognitiva.</p>
+<p><strong>Dose:</strong> 3 a 5g/dia. Qualquer horário. Todos os dias.</p>
+<p><strong>Marcas sugeridas:</strong></p>
+<div class="bg"><span class="bc">Growth</span><span class="bc">Max Titanium</span><span class="bc">Nutrify</span><span class="bc">Dux</span><span class="bc">Integral Médica</span><span class="bc">Universal</span><span class="bc">Darkness</span><span class="bc">Probiotica</span></div>
+</div></div>
+<div class="ai"><div class="ah"><span>☕ Cafeína</span><span class="ic">+</span></div><div class="ab">
+<p>Estimulante que aumenta alerta, concentração e diminui percepção de esforço.</p>
+<p><strong>Dose:</strong> 4 a 6 mg/kg de peso. Cápsulas de 200mg.</p>
+<p><strong>Evitar:</strong> hipertensos, ansiosos, problemas gástricos, crianças.</p>
+</div></div>
+<div class="ai"><div class="ah"><span>🧪 Bicarbonato</span><span class="ic">+</span></div><div class="ab">
+<p>Reduz acidez sanguínea e muscular em exercício de alta intensidade.</p>
+<p><strong>Dose:</strong> 0,3-0,5g/kg. Uso agudo (1-3 dias, 1-3h antes) ou crônico (5-6 dias, fracionado).</p>
+</div></div>
+<div class="ai"><div class="ah"><span>🥬 Nitrato</span><span class="ic">+</span></div><div class="ab">
+<p>Convertido em óxido nítrico → vasodilatação → melhor fluxo de nutrientes e oxigênio ao músculo.</p>
+<p><strong>Dose:</strong> 310 a 560mg/dia. Ingerir 2h antes do treino.</p>
+<p><strong>Fontes alimentares:</strong> beterraba, espinafre, repolho, couve, acelga, alho-poró, rúcula.</p>
+</div></div>
+<div class="ai"><div class="ah"><span>🔬 Beta-alanina</span><span class="ic">+</span></div><div class="ab">
+<p>Aminoácido tamponante que reduz fadiga muscular em alta intensidade.</p>
+<p><strong>Dose:</strong> 3 a 6g/dia, fracionada 4x. Ciclos de 4-8 semanas + 12 semanas de pausa.</p>
+</div></div>
+<div class="ai"><div class="ah"><span>🔋 Carboidratos (suplemento)</span><span class="ic">+</span></div><div class="ab">
+<p>Energia rápida para exercício de média a alta intensidade e longa duração.</p>
+<ul>
+<li><strong>Pré-treino:</strong> 1-4g/kg, 1-4h antes</li>
+<li><strong>Durante:</strong> 30-60g por hora</li>
+<li><strong>Pós-treino:</strong> 1-1,2g/kg até 4h após</li>
+</ul></div></div>
+</div>
+</section>
+
+<!-- INDUSTRIALIZADOS -->
+<section class="P" id="ind">
+<h2>Guia de Industrializados</h2><div class="dv"></div>
+<p class="intro">Com a correria do dia a dia, opções práticas são necessárias. Nem todos industrializados são ruins — mas devemos saber escolher. Priorize alimentos naturais quando possível.</p>
+<div class="ac">
+<div class="ai"><div class="ah"><span>🍅 Molho de Tomate</span><span class="ic">+</span></div><div class="ab">
+<p>Um bom molho de tomate deve ter a <strong>menor quantidade de ingredientes possível</strong>.</p>
+<p><strong>Boas opções:</strong> ingredientes como "Tomate 99%, sal e ácido cítrico" ou "Tomate, sal e açúcar".</p>
+<p><strong>Evite:</strong> os que contêm amido modificado, aromatizantes, conservantes e corantes.</p>
+</div></div>
+<div class="ai"><div class="ah"><span>🧃 Sucos</span><span class="ic">+</span></div><div class="ab">
+<p>Prefira <strong>suco integral 100% fruta</strong>. Verifique se o rótulo diz "100% suco de uvas" (ou outra fruta).</p>
+<p><strong>Evite:</strong> sucos com água, açúcar, maltodextrina, aromatizantes e corantes na lista de ingredientes.</p>
+</div></div>
+<div class="ai"><div class="ah"><span>🍞 Pão Integral</span><span class="ic">+</span></div><div class="ab">
+<p>O <strong>primeiro ingrediente</strong> da lista deve ser <strong>farinha integral</strong>. Mínimo de conservantes e aditivos.</p>
+<p><strong>Boas opções:</strong></p>
+<div class="bg"><span class="bc">Nutrella 100%</span><span class="bc">Wickbold</span><span class="bc">Plusvita 7 Grãos</span></div>
+</div></div>
+<div class="ai"><div class="ah"><span>🥛 Iogurtes</span><span class="ic">+</span></div><div class="ab">
+<p>Prefira iogurtes com <strong>apenas 2 ingredientes</strong>: leite e fermento lácteo. Iogurte natural é a melhor opção.</p>
+<p><strong>Iogurtes proteicos:</strong> boas opções para quem precisa de mais proteína no dia.</p>
+</div></div>
+<div class="ai"><div class="ah"><span>🍫 Barrinhas Proteicas</span><span class="ic">+</span></div><div class="ab">
+<p>Uso <strong>esporádico</strong>, priorizando dias mais corridos. Verifique: mínimo 10g de proteína, máximo 8g de açúcar.</p>
+</div></div>
+<div class="ai"><div class="ah"><span>💊 Whey Protein</span><span class="ic">+</span></div><div class="ab">
+<p>Mesmas marcas do guia de suplementos:</p>
+<div class="bg"><span class="bc">Dux</span><span class="bc">Max Titanium</span><span class="bc">Integral Médica</span><span class="bc">Atlhetica</span><span class="bc">Growth</span><span class="bc">Probiotica</span></div>
+<div class="dk"><strong>Atenção:</strong> verifique se é o <strong>100% Whey</strong> (especialmente Integral Médica e Max Titanium).</div>
+</div></div>
+<div class="ai"><div class="ah"><span>⚡ Creatina</span><span class="ic">+</span></div><div class="ab">
+<p>Marcas sugeridas:</p>
+<div class="bg"><span class="bc">Growth</span><span class="bc">Max Titanium</span><span class="bc">Nutrify</span><span class="bc">Dux</span><span class="bc">Integral Médica</span><span class="bc">Universal</span><span class="bc">Darkness</span><span class="bc">Probiotica</span></div>
+</div></div>
+</div>
+</section>
+
+<!-- FRUTAS -->
+<section class="P" id="fru">
+<h2>Substituição de Frutas</h2><div class="dv"></div>
+<p class="intro">Todas as quantidades abaixo equivalem a <strong>1 porção de fruta</strong> e podem ser substituídas entre si.</p>
+<input type="text" class="frus" id="fruSrc" placeholder="🔍 Buscar fruta...">
+<div class="frug" id="fruG"></div>
+</section>
+
+<!-- RECEITAS -->
+<section class="P" id="rec">
+<h2>Receitas</h2><div class="dv"></div>
+<p class="intro">Clique em uma receita para ver ingredientes e modo de preparo.</p>
+<div class="rsn" id="rNav">
+<button class="a" data-c="doces">🍫 Doces</button>
+<button data-c="salgadas">🥗 Salgadas</button>
+<button data-c="lowfodmap">🌿 Low FODMAP</button>
+</div>
+<div class="rg" id="rG"></div>
+</section>
+
+</main>
+<footer>
+<p class="fn">Artur Arrais</p><p>Nutrição Descomplicada</p>
+<p style="margin-top:.8rem;font-size:.72rem;opacity:.7">© 2026 — Conteúdo informativo, não substitui a consulta individualizada.</p>
+</footer>
+
+<script>
+// TABS
+const tbs=document.querySelectorAll('.tb'),pns=document.querySelectorAll('.P');
+function go(id){tbs.forEach(t=>t.classList.toggle('a',t.dataset.t===id));pns.forEach(p=>p.classList.toggle('a',p.id===id));window.scrollTo({top:0,behavior:'smooth'})}
+tbs.forEach(b=>b.addEventListener('click',()=>go(b.dataset.t)));
+// ACCORDION (delegation)
+document.addEventListener('click',e=>{const h=e.target.closest('.ah');if(h)h.parentElement.classList.toggle('op')});
+// RECIPE CARDS (delegation)
+document.addEventListener('click',e=>{const h=e.target.closest('.rch');if(h)h.parentElement.classList.toggle('op')});
+
+// FODMAP
+const foods=[
+{n:'🍌 Banana (não madura)',c:'frutas',l:'baixo'},{n:'🍓 Morango',c:'frutas',l:'baixo'},{n:'🥭 Mamão',c:'frutas',l:'baixo'},{n:'🍈 Melão cantaloupe',c:'frutas',l:'baixo'},{n:'🥝 Kiwi',c:'frutas',l:'baixo'},{n:'🍊 Laranja',c:'frutas',l:'baixo'},{n:'🍇 Uva',c:'frutas',l:'baixo'},{n:'🍍 Abacaxi',c:'frutas',l:'baixo'},{n:'🍋 Limão',c:'frutas',l:'baixo'},{n:'Maracujá',c:'frutas',l:'baixo'},{n:'🍊 Tangerina',c:'frutas',l:'baixo'},{n:'Framboesa',c:'frutas',l:'baixo'},
+{n:'🥑 Abacate (até ¼)',c:'frutas',l:'moderado'},{n:'🥥 Coco fresco (até 30g)',c:'frutas',l:'moderado'},{n:'🫐 Mirtilo (até 40g)',c:'frutas',l:'moderado'},{n:'🍌 Banana madura',c:'frutas',l:'moderado'},
+{n:'🍎 Maçã',c:'frutas',l:'alto'},{n:'🍐 Pera',c:'frutas',l:'alto'},{n:'🥭 Manga',c:'frutas',l:'alto'},{n:'🍉 Melancia',c:'frutas',l:'alto'},{n:'🍑 Pêssego',c:'frutas',l:'alto'},{n:'Ameixa',c:'frutas',l:'alto'},{n:'🍒 Cereja',c:'frutas',l:'alto'},{n:'Frutas secas',c:'frutas',l:'alto'},{n:'Damasco',c:'frutas',l:'alto'},{n:'Caqui',c:'frutas',l:'alto'},
+{n:'🥒 Abobrinha',c:'vegetais',l:'baixo'},{n:'🥕 Cenoura',c:'vegetais',l:'baixo'},{n:'🥒 Pepino',c:'vegetais',l:'baixo'},{n:'🍅 Tomate',c:'vegetais',l:'baixo'},{n:'🥬 Espinafre',c:'vegetais',l:'baixo'},{n:'🥬 Alface',c:'vegetais',l:'baixo'},{n:'🫑 Pimentão vermelho',c:'vegetais',l:'baixo'},{n:'🥔 Batata inglesa',c:'vegetais',l:'baixo'},{n:'Vagem',c:'vegetais',l:'baixo'},{n:'🥬 Rúcula',c:'vegetais',l:'baixo'},{n:'🥬 Couve',c:'vegetais',l:'baixo'},{n:'🍆 Berinjela',c:'vegetais',l:'baixo'},{n:'Chuchu',c:'vegetais',l:'baixo'},{n:'Quiabo',c:'vegetais',l:'baixo'},
+{n:'🍠 Batata doce (até 75g)',c:'vegetais',l:'moderado'},{n:'🥦 Brócolis (até 75g)',c:'vegetais',l:'moderado'},{n:'🌽 Milho verde',c:'vegetais',l:'moderado'},{n:'🎃 Abóbora',c:'vegetais',l:'moderado'},
+{n:'🧄 Alho',c:'vegetais',l:'alto'},{n:'🧅 Cebola',c:'vegetais',l:'alto'},{n:'Alho-poró',c:'vegetais',l:'alto'},{n:'🥦 Couve-flor',c:'vegetais',l:'alto'},{n:'🍄 Cogumelo',c:'vegetais',l:'alto'},{n:'Aspargo',c:'vegetais',l:'alto'},{n:'Ervilha',c:'vegetais',l:'alto'},{n:'🥬 Repolho',c:'vegetais',l:'alto'},{n:'Beterraba',c:'vegetais',l:'alto'},
+{n:'🍗 Frango',c:'proteinas',l:'baixo'},{n:'🥩 Carne bovina',c:'proteinas',l:'baixo'},{n:'🐟 Peixe',c:'proteinas',l:'baixo'},{n:'🥓 Carne suína',c:'proteinas',l:'baixo'},{n:'🥚 Ovos',c:'proteinas',l:'baixo'},{n:'Tofu firme',c:'proteinas',l:'baixo'},{n:'🦐 Camarão',c:'proteinas',l:'baixo'},{n:'🐟 Atum',c:'proteinas',l:'baixo'},
+{n:'Grão-de-bico (~40g)',c:'proteinas',l:'moderado'},
+{n:'🫘 Feijão',c:'proteinas',l:'alto'},{n:'Lentilha',c:'proteinas',l:'alto'},{n:'Soja',c:'proteinas',l:'alto'},
+{n:'🍚 Arroz branco',c:'graos',l:'baixo'},{n:'🍚 Arroz integral',c:'graos',l:'baixo'},{n:'Quinoa',c:'graos',l:'baixo'},{n:'🌾 Aveia (até 30g)',c:'graos',l:'baixo'},{n:'Tapioca',c:'graos',l:'baixo'},{n:'Polenta',c:'graos',l:'baixo'},{n:'🍞 Pão sem glúten',c:'graos',l:'baixo'},{n:'Farinha de arroz',c:'graos',l:'baixo'},
+{n:'🍞 Trigo (pão, macarrão)',c:'graos',l:'alto'},{n:'Centeio',c:'graos',l:'alto'},{n:'Cevada',c:'graos',l:'alto'},{n:'Cuscuz',c:'graos',l:'alto'},
+{n:'🥛 Leite sem lactose',c:'laticinios',l:'baixo'},{n:'🧀 Parmesão',c:'laticinios',l:'baixo'},{n:'🧀 Brie',c:'laticinios',l:'baixo'},{n:'🧀 Camembert',c:'laticinios',l:'baixo'},{n:'Iogurte sem lactose',c:'laticinios',l:'baixo'},{n:'🧈 Manteiga',c:'laticinios',l:'baixo'},{n:'🧀 Mussarela (até 40g)',c:'laticinios',l:'baixo'},
+{n:'🥛 Leite comum',c:'laticinios',l:'alto'},{n:'Iogurte comum',c:'laticinios',l:'alto'},{n:'Ricota',c:'laticinios',l:'alto'},{n:'Cottage',c:'laticinios',l:'alto'},{n:'🍦 Sorvete',c:'laticinios',l:'alto'},{n:'Creme de leite',c:'laticinios',l:'alto'},
+{n:'🥜 Castanha-do-pará',c:'oleaginosas',l:'baixo'},{n:'Noz pecã',c:'oleaginosas',l:'baixo'},{n:'Macadâmia',c:'oleaginosas',l:'baixo'},{n:'Semente abóbora',c:'oleaginosas',l:'baixo'},{n:'Chia (até 1 col)',c:'oleaginosas',l:'baixo'},
+{n:'Amêndoa (até 10)',c:'oleaginosas',l:'moderado'},
+{n:'Castanha de caju',c:'oleaginosas',l:'alto'},{n:'Pistache',c:'oleaginosas',l:'alto'},
+{n:'Açúcar comum',c:'outros',l:'baixo'},{n:'🫒 Azeite',c:'outros',l:'baixo'},{n:'☕ Café (preto)',c:'outros',l:'baixo'},{n:'🍵 Chá preto',c:'outros',l:'baixo'},
+{n:'🍯 Mel',c:'outros',l:'alto'},{n:'Xarope de agave',c:'outros',l:'alto'},{n:'Sorbitol',c:'outros',l:'alto'},{n:'Manitol',c:'outros',l:'alto'},{n:'Xilitol',c:'outros',l:'alto'},{n:'HFCS',c:'outros',l:'alto'}
+];
+const cL={frutas:'Fruta',vegetais:'Vegetal',proteinas:'Proteína',graos:'Grão',laticinios:'Laticínio',oleaginosas:'Oleag.',outros:'Outros'};
+const lL={baixo:'Baixo',moderado:'Moderado',alto:'Alto'};
+let cF='all',cS='';
+function rF(){const g=document.getElementById('fG');g.innerHTML='';
+const f=foods.filter(x=>{const ms=!cS||x.n.toLowerCase().includes(cS);const mf=cF==='all'||cF===x.l||cF===x.c;return ms&&mf});
+if(!f.length){g.innerHTML='<div class="em">Nenhum alimento encontrado.</div>';return}
+f.forEach(x=>{const d=document.createElement('div');d.className='fi '+x.l;
+d.innerHTML=`<div><div class="fn">${x.n}</div><div class="fcat">${cL[x.c]}</div></div><span class="ft ${x.l}">${lL[x.l]}</span>`;g.appendChild(d)})}
+rF();
+document.getElementById('fSrc').addEventListener('input',e=>{cS=e.target.value.toLowerCase().trim();rF()});
+document.getElementById('fBtns').addEventListener('click',e=>{const b=e.target.closest('.fb');if(!b)return;document.querySelectorAll('#fBtns .fb').forEach(x=>x.classList.remove('a'));b.classList.add('a');cF=b.dataset.f;rF()});
+
+// FRUTAS
+const frutas=[
+{e:'🍌',n:'Banana',q:'1 unidade'},{e:'🍊',n:'Laranja',q:'1 unidade'},{e:'🍎',n:'Maçã',q:'1 unidade'},{e:'🍐',n:'Pera',q:'1 unidade'},{e:'🥝',n:'Kiwi',q:'1 unidade'},{e:'🍑',n:'Goiaba',q:'1 unidade'},{e:'🍊',n:'Tangerina',q:'1 unidade pequena'},{e:'🍑',n:'Caqui',q:'1 unidade pequena'},{e:'⭐',n:'Carambola',q:'1 unidade média'},
+{e:'🥭',n:'Mamão',q:'1 fatia'},{e:'🍍',n:'Abacaxi',q:'2 fatias pequenas'},{e:'🍉',n:'Melancia',q:'1 fatia grande'},{e:'🍈',n:'Melão',q:'3 fatias pequenas'},
+{e:'🍇',n:'Uva',q:'10 unidades'},{e:'🍓',n:'Morango',q:'12 unidades'},{e:'🫐',n:'Mirtilo',q:'50 unidades'},{e:'🍑',n:'Pêssego',q:'2 unidades'},{e:'🟣',n:'Ameixa',q:'1 unidade grande'},{e:'🫐',n:'Amora',q:'30 unidades'},{e:'🔴',n:'Caju',q:'1,5 unidade'},{e:'🟡',n:'Ciriguela',q:'3 unidades'},{e:'🍒',n:'Acerola',q:'8 unidades'},{e:'🟣',n:'Jabuticaba',q:'20 unidades'},{e:'🔴',n:'Framboesa',q:'10 unidades'},{e:'🟡',n:'Lichia',q:'8 unidades'},
+{e:'🥑',n:'Abacate',q:'2 col. sopa'},{e:'🥭',n:'Manga',q:'90g (~6 col. sopa)'},{e:'🐉',n:'Pitaya',q:'100g (~6 col. sopa)'},{e:'🟢',n:'Graviola',q:'75g (~5 col. sopa)'},{e:'🍑',n:'Maracujá',q:'2 unidades'}
+];
+let fruS='';
+function rFru(){const g=document.getElementById('fruG');g.innerHTML='';
+const f=frutas.filter(x=>!fruS||x.n.toLowerCase().includes(fruS));
+if(!f.length){g.innerHTML='<div class="em">Fruta não encontrada.</div>';return}
+f.forEach(x=>{const d=document.createElement('div');d.className='fruc';d.innerHTML=`<span class="emoji">${x.e}</span><h4>${x.n}</h4><p>${x.q}</p>`;g.appendChild(d)})}
+rFru();
+document.getElementById('fruSrc').addEventListener('input',e=>{fruS=e.target.value.toLowerCase().trim();rFru()});
+
+// RECEITAS
+const R={
+doces:[
+{n:'🍫 Mousse de Chocolate',i:['50g chocolate 70%','3 claras','1 scoop whey'],p:'Claras em neve. Derreta chocolate em intervalos de 30s. Misture tudo. Congelador 30 min.'},
+{n:'🍌 Bolo de Banana com Cacau',i:['½ banana','3 col. aveia','1 copo leite','15g cacau','1 col. fermento'],p:'Bata tudo. Forno 200°C, 15 min.'},
+{n:'🍫 Bolo de Chocolate',i:['2 col. farinha aveia','½ banana','1 col. pasta amendoim','10ml leite','1 col. cacau','1 col. fermento','1 col. mel'],p:'Forma untada 180°C 15 min. Recheie com pasta de amendoim.'},
+{n:'🍎 Muffins de Maçã',i:['2 col. farinha arroz','½ maçã','1 col. adoçante','1 ovo','10ml leite','1 col. fermento','Canela'],p:'Misture, formas de cupcake, 180°C 15 min.'},
+{n:'🍓 Sorvete de Morango',i:['1 iogurte natural','1 banana','5 morangos','1 col. mel','6 castanhas'],p:'Congele frutas. Bata tudo. Castanhas por cima.'},
+{n:'🍪 Cookie de Chocolate',i:['15g choc meio amargo','1 ovo','1½ col. aveia','1 col. cacau','1 col. mel','Adoçante'],p:'Derreta choc, misture ovos e resto. 180°C 10 min.'},
+{n:'🍬 Bombom Gelado',i:['1 col. pasta amendoim','1 col. geleia','1 med. whey'],p:'Camadas em forma de silicone: pasta → geleia → calda whey.'},
+{n:'🍼 Brigadeiro de Leite Ninho',i:['4 col. leite em pó','75ml leite','5g xilitol','½ col. baunilha'],p:'Misture tudo. Fogo baixo até desgrudar.'},
+{n:'🥥 Beijinho de Whey',i:['2 col. leite desnatado','Whey','1 col. coco'],p:'Misture. Congelador.'},
+{n:'🍪 Cookie Proteico',i:['40g aveia','20g pasta amendoim','20g mel','1 ovo','1 scoop whey'],p:'Misture. 180°C 10-15 min.'},
+{n:'🍫 Petit Gateau',i:['160g maçã','1 ovo','60g iogurte','15g cacau','½ col. adoçante','30g choc 70%'],p:'Bata tudo. Air fryer 10 min 180°C.'},
+{n:'🍫 Palha Italiana',i:['1 scoop whey','15g leite em pó','10g cacau','Adoçante','3 biscoitos maisena'],p:'Misture. Biscoitos por cima. Geladeira 20 min.'},
+{n:'🥥 Leite Condensado de Coco',i:['1½ xíc. leite coco','½ xíc. açúcar demerara','½ xíc. água quente'],p:'Bata no liquidificador.'},
+{n:'🍫 Chocolate Crocante',i:['100g choc 70%','1 biscoito arroz','30g amêndoas/avelãs'],p:'Derreta choc. Triture o resto. Misture. Congelador 1h.'},
+{n:'🥐 Churros',i:['1 fatia pão','20g doce de leite','Leite'],p:'Recheie, enrole, pincele leite, xilitol. Air fryer 5 min 180°C.'},
+{n:'🟫 Brownie de Frigideira',i:['1 ovo','1 col. tapioca','1 col. cacau 70%','1 col. fermento'],p:'Misture. Frigideira até firmar.'},
+{n:'🍌 Crepe de Banana',i:['1 Rap 10','1 banana','10g whey','10g choc'],p:'Creminho whey na massa. Banana, enrole. Forno/air fryer.'},
+{n:'🍌 Brownie de Banana',i:['1 banana','15g whey','15g cacau','1 ovo'],p:'Misture tudo. Forno 10 min 180°C.'},
+{n:'🧀 Pão Romeu e Julieta',i:['1 ovo','1½ xíc. queijo coalho','1 col. tapioca','1 col. aveia','Goiabada'],p:'Massa + goiabada no meio. Air fryer 15 min 200°C.'},
+{n:'🍊 Mousse de Maracujá',i:['5 polpas maracujá','2 latas creme leite s/ lactose','8 col. leite pó s/ lactose','Gelatina','Adoçante'],p:'Bata tudo. Geladeira 4h.'},
+{n:'🍋 Mousse de Limão',i:['150g iogurte','30g leite em pó','15g whey neutro','Suco ½ limão','Adoçante'],p:'Misture tudo. Geladeira.'},
+{n:'🥞 Panqueca de Banana',i:['1 banana','1 ovo','1 col. aveia','½ col. cacau'],p:'Amasse banana, misture. Frigideira dos dois lados.'},
+{n:'🍌 Bolo de Banana',i:['1 banana','1 ovo','1 col. aveia','½ col. cacau','1 col. fermento'],p:'Misture. Forno 15 min 180°C.'},
+{n:'🧁 Cupcake de Chocolate',i:['2 ovos','30g farelo aveia','15g whey','30ml leite','10g cacau','Fermento'],p:'Misture. Forno 10 min 200°C.'},
+{n:'🍓 Creme de Morango',i:['100g morango','15g chia','150g iogurte','10g mel','10g whey'],p:'Amasse morangos. Misture tudo. Gelar.'},
+{n:'🍓 Picolé Proteico',i:['100g morango','100g iogurte','30g whey','10g choc'],p:'Misture, forme discos, palitinhos. Congele. Chocolate por cima.'},
+{n:'🍓 Panqueca Sensação',i:['15g farelo aveia','1 ovo','30ml leite','10g cacau','25g whey','Fermento','4 morangos'],p:'Massa na frigideira. Cobertura: creminho whey + morangos.'},
+{n:'🍫 Mousse de Chocolate 2',i:['150g iogurte','25g choc','Cacau','Adoçante'],p:'Derreta choc, misture ao iogurte. Congele.'},
+{n:'🍇 Gelado de Uva',i:['80g uva','60g iogurte grego','7g Laka Oreo','5g leite pó'],p:'Camadas: uvas, iogurte, congelar, choc por cima. Freezer 1h.'},
+{n:'🍞 Rabanada Fake',i:['2 fatias pão','30g banana','5g doce leite','10g whey','1 ovo','20ml leite'],p:'Creme whey+doce de leite. Pão + banana. Banhar em ovo+leite. Frigideira.'},
+{n:'🥕 Bolo de Cenoura Proteico',i:['1 cenoura 100g','1 ovo','40g farinha aveia','Adoçante','Fermento','30g whey','15g leite pó'],p:'Micro 3 min cenoura. Bata com ovo. Misture resto. Frigideira com tampa. Cobertura: whey+leite pó+água.'},
+{n:'🍫 Brigadeiro Saudável',i:['1 xíc. leite em pó','1 xíc. leite','30g choc meio amargo','2 col. cacau'],p:'Misture e cozinhe 6 min. Desligue, misture mais 1 col. cacau.'}
+],
+salgadas:[
+{n:'🍔 Hambúrguer de Frango',i:['100g frango','Páprica','Pimenta','Limão','1 ovo','15g flocão'],p:'Tempere, passe no ovo e flocão. Air fryer 25 min.'},
+{n:'🧀 Pão de Queijo',i:['1 ovo','1 col. tapioca','1 col. requeijão light','1 fatia mussarela','Fermento'],p:'Misture. Air fryer 15 min 200°C.'},
+{n:'🧀 Aperitivo Queijo Coalho',i:['Queijo coalho','80g bacon','Mel','Tomilho'],p:'Enrole bacon no queijo. Air fryer 10 min 180°C.'},
+{n:'🥔 Bolinho de Aipim',i:['150g macaxeira','100g frango','1 col. requeijão'],p:'Misture, bolinhas, pincele gema. Air fryer 15 min 180°C.'},
+{n:'🍚 Bolinho de Arroz',i:['1 xíc. arroz','½ xíc. polvilho','Sal, páprica'],p:'Misture, forme discos. Air fryer 20 min 180°C.'},
+{n:'🧀 Bolinha de Queijo',i:['250g mussarela','1 ovo','3 col. amido'],p:'Bolinhas, geladeira 30 min. Air fryer 200°C.'},
+{n:'🍗 Coxinha',i:['1 batata','200g frango','Ricota/requeijão'],p:'Amasse batata+frango. Recheie. Air fryer 30 min 180°C.'},
+{n:'🥞 Crepe',i:['1 ovo','1 col. requeijão','1 fatia mussarela','2 col. aveia','Banana, canela'],p:'Misture massa. Frigideira. Recheie.'},
+{n:'🧀 Dadinho de Tapioca',i:['200g tapioca','200g queijo coalho','400ml leite','Sal'],p:'Misture. Geladeira 2h. Corte quadradinhos. Forno 25 min 200°C.'},
+{n:'🥧 Tortinha Fit',i:['2 ovos','Requeijão','Tomate, cebolinha','2 wraps','Mussarela'],p:'Misture ovos+recheio. Wraps em forma. Forno 15 min 200°C.'},
+{n:'🥔 Wrap de Batata',i:['1 batata crua','1 ovo','Sal, orégano'],p:'Rale, retire água. Misture. Frigideira em fogo baixo.'},
+{n:'🥟 Mini Esfiha',i:['1 batata cozida','3 col. farinha arroz','1 clara','Mussarela, ricota'],p:'Masse, recheie. Air fryer 15 min 180°C.'},
+{n:'🍗 Nuggets',i:['1 filé frango','1 batata','1 cebola','1 ovo','Farinha'],p:'Bata tudo. Molde. Air fryer 15 min 180°C.'},
+{n:'🍞 Pão de Aveia',i:['1 ovo','2 col. leite pó','1 col. farinha aveia','Fermento'],p:'Misture. Air fryer 10 min 160°C.'},
+{n:'🥪 Sanduíche Natural',i:['2 ovos cozidos','Requeijão','2 fatias mussarela','Pão','Orégano'],p:'Amasse ovos+requeijão. Recheie pão.'},
+{n:'🍳 Toast de Ovos',i:['1 pão','Requeijão','1 ovo','2 fatias queijo','Tomate cereja'],p:'Afunde pão. Coloque recheio. Air fryer 10 min 180°C.'},
+{n:'🥔 Snack de Batata',i:['2 batatas','2 col. amido','2 col. farinha arroz'],p:'Bolinhas. Queijo ralado + azeite. Air fryer 20-30 min 180°C.'},
+{n:'🥬 Wrap de Espinafre',i:['1 xíc. espinafre','Cebolinha','1 xíc. aveia','3 ovos','Sal, alho, água'],p:'Bata tudo. Frigideira dos dois lados.'},
+{n:'🥦 Asas de Couve-flor',i:['1 couve-flor','Flocos milho','Farinha','Sal, páprica, pimenta','Água'],p:'Corte, massa, empane. Forno 30 min 200°C.'},
+{n:'🍕 Pizza de Rap 10',i:['1 Rap 10','Molho tomate','Mussarela','80g frango','Requeijão'],p:'Monte. Air fryer 5-10 min 180°C.'}
+],
+lowfodmap:[
+{n:'🍔 Hambúrguer de Frango',i:['100g frango','Páprica','Pimenta','Limão','1 ovo','15g flocão'],p:'Tempere, passe no ovo e flocão. Air fryer 25 min.'},
+{n:'🥔 Bolinho de Batata com Frango',i:['150g batata','100g frango','Requeijão vegano'],p:'Misture. Bolinhas. Air fryer 15 min 180°C.'},
+{n:'🍚 Bolinho de Arroz',i:['1 xíc. arroz','½ xíc. polvilho','Sal, páprica'],p:'Forme discos. Air fryer 20 min 180°C.'},
+{n:'🧀 Bolinha de Queijo',i:['250g mussarela vegana','1 ovo','3 col. amido'],p:'Bolinhas. Geladeira 30 min. Air fryer 200°C.'},
+{n:'🍗 Coxinha',i:['1 batata','200g frango','Requeijão/ricota vegana'],p:'Amasse. Recheie. Air fryer 30 min 180°C.'},
+{n:'🥧 Tortinha Fit',i:['2 ovos','Requeijão vegano','Tomate, cebolinha','Wraps','Queijo vegano'],p:'Monte. Forno 15 min 200°C.'},
+{n:'🥔 Wrap de Batata',i:['1 batata crua','1 ovo','Sal, orégano'],p:'Rale, retire água. Frigideira fogo baixo.'},
+{n:'🥟 Mini Esfiha',i:['1 batata cozida','3 col. farinha arroz','1 clara','Queijo vegano, ricota vegana'],p:'Masse. Air fryer 15 min 180°C.'},
+{n:'🍗 Nuggets',i:['1 filé frango','1 batata','1 ovo','Farinha (sem cebola)'],p:'Bata tudo. Air fryer 15 min 180°C.'},
+{n:'🥪 Sanduíche Natural',i:['2 ovos cozidos','Requeijão vegano','Queijo vegano','Pão sem glúten','Orégano'],p:'Amasse ovos. Recheie.'},
+{n:'🥔 Snack de Batata',i:['2 batatas','2 col. amido','2 col. farinha arroz'],p:'Bolinhas. Air fryer 20-30 min 180°C.'},
+{n:'🍌 Vitamina de Frutas',i:['1 banana congelada','5 morangos','Cacau','Água ou leite vegetal'],p:'Bata tudo. Dica: congele frutas antes.'},
+{n:'🥬 Wrap de Espinafre',i:['Espinafre','Cebolinha','Aveia sem glúten','3 ovos','Sal'],p:'Bata tudo. Frigideira dos dois lados.'},
+{n:'🥧 Quiche sem Glúten',i:['Massa: farinha arroz, painço, tapioca, manteiga, vinagre','Recheio: 400g frango, cúrcuma, páprica, tomates'],p:'Massa: misture farinhas+manteiga, vinagre, água. Geladeira. Recheio: refogue frango com temperos. Abra massa na forma, furos, recheio. Forno até dourar.'}
+]};
+const rG=document.getElementById('rG');let cC='doces';
+function rR(){rG.innerHTML='';R[cC].forEach(r=>{const c=document.createElement('div');c.className='rc';
+c.innerHTML=`<div class="rch"><div><h4>${r.n}</h4><div class="rtg">${cC==='doces'?'Doce':cC==='salgadas'?'Salgada':'Low FODMAP'}</div></div><span class="ra">▾</span></div>
+<div class="rb"><h5>Ingredientes</h5><ul>${r.i.map(x=>`<li>${x}</li>`).join('')}</ul><h5>Modo de preparo</h5><p>${r.p}</p></div>`;
+rG.appendChild(c)})}
+rR();
+document.getElementById('rNav').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#rNav button').forEach(x=>x.classList.remove('a'));b.classList.add('a');cC=b.dataset.c;rR()});
+</script>
+</body>
+</html>
